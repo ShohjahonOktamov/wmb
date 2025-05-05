@@ -1,0 +1,47 @@
+# .gitignore
+
+# Python bytecode files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment directories
+venv/
+env/
+.venv/
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# Python package distribution
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Environment variables file
+.env
+
+# SQLite database file
+*.sqlite3
+*.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# macOS system files
+.DS_Store
+
+# Windows system files
+Thumbs.db
+
+# Pytest cache
+.cache/
+
+# Temporary files
+*.swp
+*.swo
