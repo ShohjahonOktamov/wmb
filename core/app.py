@@ -7,8 +7,8 @@ from aiohttp.web import Application, Response
 from aiohttp.web import Request
 
 from bot import bot, dp
-from bot.config import WEBHOOK_URL
 from bot.router import setup_routers
+from .config import WEBHOOK_URL
 
 
 async def on_startup(app: Application) -> None:

@@ -6,7 +6,10 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-APPLICATION_HOST: str | None = os.getenv(key="WEBHOOK_HOST")
+APPLICATION_HOST: str | None = os.getenv(key="APPLICATION_HOST")
 
-APPLICATION_PORT: str | None = os.getenv(key="WEBHOOK_PORT")
+APPLICATION_PORT: int = int(os.getenv(key="APPLICATION_PORT"))
 
+APPLICATION_ROOT_URL: str | None = os.getenv(key="APPLICATION_ROOT_URL")
+
+WEBHOOK_URL: str = f"{APPLICATION_ROOT_URL}/webhook"
