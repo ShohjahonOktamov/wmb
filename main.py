@@ -6,7 +6,7 @@ from sys import stdout
 from aiohttp.web import Application
 from aiohttp.web import run_app
 
-from app import create_app
+from core.app import create_app
 
 logging.basicConfig(level=logging.INFO, stream=stdout)
 

@@ -2,7 +2,7 @@
 
 from sqlalchemy import Column, Integer, BigInteger
 
-from ..db_session import Base
+from ..session import Base
 
 
 class User(Base):

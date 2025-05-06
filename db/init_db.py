@@ -4,7 +4,8 @@ import logging
 
 from sqlalchemy.exc import SQLAlchemyError
 
-from .db_session import engine, Base
+from db import engine, Base
+from db.models import Movie, User
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)

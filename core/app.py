@@ -1,4 +1,4 @@
-# app.py
+# core/app.py
 
 import logging
 

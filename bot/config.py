@@ -8,6 +8,6 @@ load_dotenv()
 
 TELEGRAM_BOT_API_TOKEN: str | None = os.getenv(key="TELEGRAM_BOT_API_TOKEN")
 
-WEB_APPLICATION_ROOT_URL: str | None = os.getenv(key="WEB_APPLICATION_ROOT_URL")
+APPLICATION_ROOT_URL: str | None = os.getenv(key="APPLICATION_ROOT_URL")
 
-WEBHOOK_URL: str = f"{WEB_APPLICATION_ROOT_URL}/webhook"
+WEBHOOK_URL: str = f"{APPLICATION_ROOT_URL}/webhook"
