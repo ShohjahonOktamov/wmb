@@ -10,5 +10,5 @@ class Movie(Base):
 
     id = Column(Integer, primary_key=True, autoincrement=True)
     code = Column(BigInteger, unique=True, index=True, nullable=False)
-    title = Column(String, index=True, nullable=False)
-    message_id = Column(BigInteger, index=True, unique=True, nullable=False)
+    title = Column(String, nullable=False)
+    message_id = Column(BigInteger, unique=True, nullable=False)

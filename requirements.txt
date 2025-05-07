@@ -1,5 +1,6 @@
 aiogram
 aiohttp
 aiosqlite
+asyncpg
 python-dotenv
-sqlalchemy
+sqlalchemy[asyncio]
