@@ -8,20 +8,17 @@ from aiohttp.web import Request
 
 from bot import bot, dp
 from bot.router import setup_routers
-from .config import WEBHOOK_URL
 
 
 async def on_startup(app: Application) -> None:
     logging.info(msg="Startup signal received")
-    await bot.set_webhook(url=WEBHOOK_URL)
-    logging.info(msg=f"Webhook set: {WEBHOOK_URL}")
 
 
 async def on_shutdown(app: Application) -> None:
     logging.info(msg="Shutdown signal received")
     await bot.delete_webhook()
     await bot.session.close()
-    logging.info(msg="Webhook removed and bot session closed")
+    logging.info(msg="Bot session closed")
 
 
 async def handle_root(request: Request) -> Response:
