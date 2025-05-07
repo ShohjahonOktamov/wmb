@@ -12,14 +12,16 @@ from .config import WEBHOOK_URL
 
 
 async def on_startup(app: Application) -> None:
+    logging.info(msg="Startup signal received")
     await bot.set_webhook(url=WEBHOOK_URL)
-    logging.info(f"Webhook set: {WEBHOOK_URL}")
+    logging.info(msg=f"Webhook set: {WEBHOOK_URL}")
 
 
 async def on_shutdown(app: Application) -> None:
+    logging.info(msg="Shutdown signal received")
     await bot.delete_webhook()
     await bot.session.close()
-    logging.info("Webhook removed and bot session closed")
+    logging.info(msg="Webhook removed and bot session closed")
 
 
 async def handle_root(request: Request) -> Response:
