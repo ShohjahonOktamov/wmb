@@ -6,6 +6,8 @@ from aiogram.types import Message
 from db.models import User
 from db.session import AsyncSessionLocal
 from sqlalchemy import Result, select
+from ..bot import language_service
+from aiogram.types import InlineKeyboardMarkup, InlineKeyboardButton
 
 router = Router()
 
@@ -23,4 +25,14 @@ async def start(message: Message) -> None:
             session.add(user)
             await session.commit()
 
-    await message.answer(text="Start")
+    languages: dict[str, str] = language_service.get_languages()
+    keyboard: list[list[InlineKeyboardButton]] = []
+    answer: str = ''
+
+    for code, label in languages.items():
+        keyboard.append([InlineKeyboardButton(text=label, callback_data=code)])
+        answer += language_service.translate(language_code=code, text="start_message")
+
+    keyboard_markup = InlineKeyboardMarkup(keyboard=keyboard, resize_keyboard=True, one_time_keyboard=True)
+
+    await message.answer(text=answer, reply_markup=keyboard_markup)

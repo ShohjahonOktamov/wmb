@@ -19,8 +19,8 @@ async def on_startup(app: Application) -> None:
 
 async def on_shutdown(app: Application) -> None:
     logging.info(msg="==> Shutdown signal received")
-    # await bot.delete_webhook()
-    # await bot.session.close()
+    await bot.delete_webhook()
+    await bot.session.close()
     logging.info(msg="==> Webhook removed and bot session closed")
 
 

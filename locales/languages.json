@@ -1,14 +1,5 @@
 {
-  "en": {
-    "language": "English",
-    "flag": "🇬🇧"
-  },
-  "ru": {
-    "language": "Русский",
-    "flag": "🇷🇺"
-  },
-  "uz": {
-    "language": "O'zbek",
-    "flag": "🇺🇿"
-  }
+  "en": "\uD83C\uDDEC\uD83C\uDDE7 English",
+  "ru": "\uD83C\uDDF7\uD83C\uDDFA Русский",
+  "uz": "\uD83C\uDDFA\uD83C\uDDFF O'zbek"
 }
