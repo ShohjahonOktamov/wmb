@@ -1,0 +1,4 @@
+# locales/uz/LC_MESSAGES/messages.po
+
+msgid "start_message"
+msgstr "🇺🇿 Botimizga xush kelibsiz!\nIltimos, tilni tanlang."

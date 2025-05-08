@@ -1,0 +1,4 @@
+# locales/ru/LC_MESSAGES/messages.po
+
+msgid "start_message"
+msgstr "🇷🇺 Добро пожаловать в наш бот!\nПожалуйста, выберите язык."
