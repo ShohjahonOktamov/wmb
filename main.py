@@ -9,7 +9,9 @@ from aiohttp.web import run_app
 from core.app import create_app
 from core.config import APPLICATION_HOST, APPLICATION_PORT
 
-logging.basicConfig(level=logging.INFO, stream=stdout)
+logging.basicConfig(level=logging.DEBUG, stream=stdout)
+
+logging.getLogger("sqlalchemy.engine").setLevel(level=logging.WARNING)
 
 if __name__ == "__main__":
     app: Application = create_app()

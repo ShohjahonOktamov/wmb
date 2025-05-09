@@ -5,5 +5,14 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-msgid "start_message"
-msgstr "🇺🇿 Botimizga xush kelibsiz!\nIltimos, tilni tanlang."
+msgid "welcome_message"
+msgstr "🇺🇿 Botimizga xush kelibsiz! Iltimos, tilni tanlang"
+
+msgid "Selected"
+msgstr "Tanlandi"
+
+msgid "wait_movie_code_message"
+msgstr "Ko'rishni hoxlagan kino kodini yuboring"
+
+msgid "select_language_message"
+msgstr "🇺🇿 Tilni tanlang"

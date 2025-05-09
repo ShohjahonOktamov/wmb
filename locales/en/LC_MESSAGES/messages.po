@@ -5,5 +5,14 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-msgid "start_message"
-msgstr "🇬🇧 Welcome to our bot!\nPlease select your language."
+msgid "welcome_message"
+msgstr "🇬🇧 Welcome to our bot! Please select your language"
+
+msgid "Selected"
+msgstr "Selected"
+
+msgid "wait_movie_code_message"
+msgstr "Send the movie code you want to watch"
+
+msgid "select_language_message"
+msgstr "🇬🇧 Select your language"

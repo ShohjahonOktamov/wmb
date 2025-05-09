@@ -1,6 +1,6 @@
 aiogram
 aiohttp
-aiosqlite
-asyncpg
+aiosqlite # For sqlite3
+asyncpg # For Postgresql
 python-dotenv
 sqlalchemy[asyncio]
