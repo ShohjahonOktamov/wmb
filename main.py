@@ -11,7 +11,7 @@ from core.config import APPLICATION_HOST, APPLICATION_PORT
 
 logging.basicConfig(level=logging.DEBUG, stream=stdout)
 
-logging.getLogger("sqlalchemy.engine").setLevel(level=logging.WARNING)
+logging.getLogger("sqlalchemy").setLevel(level=logging.WARNING)
 
 if __name__ == "__main__":
     app: Application = create_app()
